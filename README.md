@@ -28,7 +28,7 @@ Answers questions about the Jordanian Labor Law in formal Arabic or Jordanian di
 ### 🧩 Other work
 | Project | What it does | Stack |
 |---|---|---|
-| [**MedEcho**](https://github.com/shaimaa204/MEEDECHO_PROJECT) | Team project: transcribes doctor–patient consultations and generates structured medical reports | Python, Whisper, OpenAI API, FastAPI, Electron |
+| **MedEcho** | Team graduation project: transcribes doctor–patient consultations and generates structured medical reports. My part: medical report generation | Python, Whisper, OpenAI API, FastAPI, Electron |
 | **OncoTrack** | Early-detection platform for colorectal cancer: risk scoring (A-APCS) and a central screening registry | Web app |
 | **ANBAT** | Petra visitor web app with bookings, souvenirs and multilingual content | React, TypeScript, Express |
 | [**ScholarFlow**](https://github.com/shaimaa204/scholar-flow) | Study planner with goals, a timetable and AI-generated study schedules | React, TypeScript, Vite, Firebase, Gemini API |
